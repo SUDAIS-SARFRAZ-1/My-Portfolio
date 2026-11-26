@@ -4,7 +4,7 @@ export interface Experience {
   period: string;
   location: string;
   isCurrent: boolean;
-  type: "Full-Time Role" | "Agency & Leadership";
+  type: "Internship" | "Agency & Leadership";
   summary: string;
   responsibilities: string[];
   technologies: string[];
@@ -12,12 +12,29 @@ export interface Experience {
 
 export const experienceData: Experience[] = [
   {
+    company: "CodTK",
+    role: "Founder & CEO",
+    period: "Oct 2026 — Present",
+    location: "Lahore, Pakistan (Remote)",
+    isCurrent: true,
+    type: "Agency & Leadership",
+    summary:
+      "I founded CodTK, a software and digital growth company that builds web, mobile, SaaS, ERP and automation solutions for clients worldwide, and I lead a remote team of 4. I built codtk.com with Next.js and TypeScript, and I handle clients end to end, from discovery and contracts to delivery.",
+    responsibilities: [
+      "Defined the company's services, positioning, pricing model and delivery process.",
+      "Signed paying clients, including a travel & tourism booking platform and a billboard advertising marketplace app.",
+      "Designed, built and deployed codtk.com on Vercel behind Cloudflare, with technical SEO and AI-search visibility.",
+      "Run outbound sales to businesses in the USA and Canada, and built the brand across LinkedIn, Facebook, Instagram and Fiverr.",
+    ],
+    technologies: ["Next.js", "TypeScript", "React", "Node.js", "PostgreSQL", "Docker", "CI/CD", "Cloudflare", "Vercel"],
+  },
+  {
     company: "Devline Solutions",
     role: "Full Stack Intern",
-    period: "Present",
+    period: "Aug 2026 — Nov 2026",
     location: "Lahore, Pakistan",
-    isCurrent: true,
-    type: "Full-Time Role",
+    isCurrent: false,
+    type: "Internship",
     summary:
       "Completed a full-stack development roadmap covering React, Node.js, Express.js, REST APIs, SQL, databases, authentication, RBAC, state management, and DevOps, then shipped a complete e-commerce application end-to-end.",
     responsibilities: [
@@ -28,22 +45,5 @@ export const experienceData: Experience[] = [
       "Applied Git/GitHub workflows and development practices throughout project implementation.",
     ],
     technologies: ["React", "Node.js", "Express.js", "REST APIs", "SQL", "JWT", "RBAC", "Zustand", "TanStack React Query", "Git / GitHub"],
-  },
-  {
-    company: "AptiScript Technologies",
-    role: "Founder & Lead Developer",
-    period: "2023 — Present",
-    location: "Lahore, Pakistan",
-    isCurrent: true,
-    type: "Agency & Leadership",
-    summary:
-      "Steering a software house delivering full-cycle web applications, mobile platforms, backend systems, and DevOps infrastructure through a team-based model.",
-    responsibilities: [
-      "Oversee software architecture, technical discovery, and delivery milestones across client engagements.",
-      "Coordinate development squads across frontend, backend, database engineering, and QA.",
-      "Architect repeatable deployment workflows leveraging Docker, GitHub Actions, and cloud hosting platforms.",
-      "Work closely with clients to translate business requirements into clean, scalable technical roadmaps.",
-    ],
-    technologies: ["System Architecture", "Node.js", "Next.js", "PostgreSQL", "APIs & Webhooks", "Docker", "CI/CD"],
   },
 ];

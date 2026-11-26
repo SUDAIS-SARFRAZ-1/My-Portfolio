@@ -24,7 +24,7 @@ export default function ContactSection() {
           index="06"
           eyebrow="Get In Touch"
           title="Contact & Collaboration Inquiries"
-          description="Reach out for full-time engineering roles, high-impact AI Full Stack contract opportunities, or team deliverables via AptiScript Technologies."
+          description="Reach out for full-time engineering roles, high-impact AI Full Stack contract opportunities, or team projects through CodTK."
         />
 
         <Reveal className="max-w-3xl mx-auto">

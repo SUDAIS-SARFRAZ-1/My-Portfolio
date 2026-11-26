@@ -1,0 +1,61 @@
+export const ventureData = {
+  title: "CodTK",
+  hook: "The software company I founded and built, helping businesses move fully online.",
+  tags: ["Next.js", "TypeScript", "React", "Vercel", "Cloudflare"],
+  role: "Founder & CEO · Built codtk.com",
+  period: "Oct 2026 — Present",
+  location: "Lahore, Pakistan · Remote team of 4 · Clients worldwide",
+  overview:
+    "CodTK is a software and digital growth company I founded to help businesses move fully online. We build web platforms, mobile apps, SaaS products, ERP systems and automation, sold on what they do for the business: more revenue or lower costs. I run the company and I designed and built its website, codtk.com, myself.",
+  myRole: [
+    "Founder & CEO: I set the direction, services, pricing model and delivery process, and I lead a remote team of 4.",
+    "Developer: I designed, built and deployed codtk.com end to end.",
+  ],
+  problem:
+    "A lot of businesses are still offline, or have a website that doesn't bring in any work. I started CodTK to sell solutions tied to a business outcome (more revenue or lower costs), not \"just a website\", on clear terms: fixed quotes, milestone payments, a contract and NDA, and the client owns the source code.",
+  built: [
+    "Built codtk.com with Next.js and TypeScript: home, 12 service pages, portfolio / case studies, process, tech stack, FAQ, about, privacy and terms",
+    "Contact page with a working enquiry form",
+    "Deployed on Vercel behind Cloudflare",
+    "Technical SEO: XML sitemap, JSON-LD structured data, and unique metadata and Open Graph tags on every page",
+    "AI-search visibility: an llms.txt file, and a robots.txt that lets in Google and AI crawlers (GPTBot, ClaudeBot, PerplexityBot)",
+    "Analytics: Google Analytics, Google Search Console, Cloudflare Web Analytics, and a verified Google Business Profile",
+    "Company email on the domain through Cloudflare Email Routing, with SPF",
+  ],
+  business: [
+    "Founded the company and defined its services, positioning, pricing model and delivery process",
+    "Lead a remote team of 4",
+    "Signed paying clients, including a travel & tourism company (a booking website with customer accounts, online payments, an admin dashboard and a CRM) and a billboard advertising marketplace app",
+    "Handle clients end to end: discovery, scoping, contracts, communication and delivery",
+    "Built the brand and social presence (LinkedIn, Facebook, Instagram, Fiverr), including short-form video content",
+    "Set up outbound sales: cold email outreach to businesses in the USA and Canada, with leads tracked in Notion",
+  ],
+  services: [
+    "Custom Web Development",
+    "Android & iOS Apps",
+    "SaaS Products",
+    "Custom ERP Systems",
+    "Backend & API Development",
+    "AI & Business Automation",
+    "Cloud & DevOps",
+    "SEO",
+    "Performance Marketing",
+    "Digital Transformation",
+    "Software Consulting",
+  ],
+  process: ["Free consultation", "Client-approved design", "Build & test (with code review)", "Launch & support"],
+  techStack: ["Next.js", "TypeScript", "React", "Node.js", "PostgreSQL", "Docker", "CI/CD", "Cloudflare", "Vercel"],
+  // Placeholders on purpose: replace each [X] with a real number before you publish.
+  results: [
+    "[X] paying clients signed",
+    "[X] client projects delivered or in progress",
+    "[X] monthly visitors to codtk.com (Google Analytics)",
+    "[X] pages indexed in Google Search Console",
+    "[X] leads from USA & Canada outreach",
+  ],
+  next: [
+    "Move to self-hosted infrastructure with Docker, CI/CD, PostgreSQL and Cloudflare",
+    "Deliver the current client projects: the travel booking platform and the billboard marketplace app",
+    "Grow outbound sales in the USA and Canada",
+  ],
+};

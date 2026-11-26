@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Sudais Sarfraz | AI Full Stack Developer & Founder",
   description:
-    "Personal portfolio of Sudais Sarfraz — AI Full Stack Developer at Devline Solutions and Founder of AptiScript Technologies. Building multi-agent systems, Next.js applications, and resilient cloud backends.",
+    "Personal portfolio of Sudais Sarfraz — AI Full Stack Developer and Founder & CEO of CodTK. Building multi-agent systems, Next.js applications, and resilient cloud backends.",
   keywords: [
     "Sudais Sarfraz",
     "AI Full Stack Developer",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     "Multi-Agent AI Systems",
     "Next.js Developer",
     "Devline Solutions",
-    "AptiScript Technologies",
+    "CodTK",
     "MindMesh",
     "Software Engineer Pakistan",
   ],
@@ -37,14 +37,14 @@ export const metadata: Metadata = {
     url: "https://sheikhsudais.dev",
     title: "Sudais Sarfraz | AI Full Stack Developer & Founder",
     description:
-      "Explore the portfolio of Sudais Sarfraz — AI Full Stack Developer & Founder of AptiScript Technologies. Flagship multi-agent architecture, enterprise MERN, and production AI.",
+      "Explore the portfolio of Sudais Sarfraz — AI Full Stack Developer & Founder of CodTK. Flagship multi-agent architecture, enterprise MERN, and production AI.",
     siteName: "Sudais Sarfraz Portfolio",
   },
   twitter: {
     card: "summary_large_image",
     title: "Sudais Sarfraz | AI Full Stack Developer & Founder",
     description:
-      "AI Full Stack Developer & Founder of AptiScript Technologies. Specialized in multi-agent orchestration and high-scale web engineering.",
+      "AI Full Stack Developer & Founder of CodTK. Specialized in multi-agent orchestration and high-scale web engineering.",
   },
   robots: {
     index: true,
@@ -59,12 +59,12 @@ const jsonLd = {
   jobTitle: "AI Full Stack Developer",
   worksFor: {
     "@type": "Organization",
-    name: "Devline Solutions",
+    name: "CodTK",
   },
   founder: {
     "@type": "Organization",
-    name: "AptiScript Technologies",
-    url: "https://aptiscript.com",
+    name: "CodTK",
+    url: "https://codtk.com",
   },
   alumniOf: {
     "@type": "EducationalOrganization",

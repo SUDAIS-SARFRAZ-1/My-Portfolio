@@ -96,11 +96,11 @@ export default function Hero() {
 
               {/* Founder callout chip */}
               <a
-                href="#aptiscript"
+                href="#codtk"
                 className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium bg-white border border-slate-200 text-slate-600 hover:text-indigo-700 hover:border-indigo-300 transition-colors shadow-sm"
               >
                 <Building2 className="w-3.5 h-3.5 text-indigo-600" />
-                <span>Founder @ AptiScript Technologies →</span>
+                <span>Founder & CEO @ CodTK →</span>
               </a>
             </motion.div>
 
@@ -126,8 +126,8 @@ export default function Hero() {
 
             {/* Supporting Positioning */}
             <motion.p variants={item} className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
-              Software engineer currently working as an{" "}
-              <strong className="text-slate-900 font-semibold">AI Full Stack Developer at Devline Solutions</strong>.
+              Software engineer and Founder & CEO of CodTK, recently finished a{" "}
+              <strong className="text-slate-900 font-semibold">Full Stack internship at Devline Solutions</strong>.
               Focused on scalable backend APIs, database architectures, DevOps pipelines, and AI-integrated products that solve real operational bottlenecks.
             </motion.p>
 

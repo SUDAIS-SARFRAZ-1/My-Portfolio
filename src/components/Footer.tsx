@@ -43,8 +43,8 @@ export default function Footer() {
             <Link href="#approach" className="hover:text-indigo-600 transition-colors">
               Approach
             </Link>
-            <Link href="#aptiscript" className="hover:text-indigo-600 transition-colors">
-              AptiScript
+            <Link href="#codtk" className="hover:text-indigo-600 transition-colors">
+              CodTK
             </Link>
             <Link href="#contact" className="hover:text-indigo-600 transition-colors">
               Contact

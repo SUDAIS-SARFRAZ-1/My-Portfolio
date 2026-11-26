@@ -6,7 +6,7 @@ import MindMeshCaseStudy from "@/components/MindMeshCaseStudy";
 import ProjectGrid from "@/components/ProjectGrid";
 import SkillsMatrix from "@/components/SkillsMatrix";
 import EngineeringApproach from "@/components/EngineeringApproach";
-import AptiScriptCallout from "@/components/AptiScriptCallout";
+import CodTKCaseStudy from "@/components/CodTKCaseStudy";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 import InteractiveTechBackground from "@/components/InteractiveTechBackground";
@@ -27,7 +27,7 @@ export default function Home() {
         <ProjectGrid />
         <SkillsMatrix />
         <EngineeringApproach />
-        <AptiScriptCallout />
+        <CodTKCaseStudy />
         <ContactSection />
       </main>
       <Footer />

@@ -25,13 +25,13 @@ export default function About() {
               <strong className="text-slate-900 font-semibold">{educationData.institution}</strong> (Graduation: {educationData.graduationYear}, {educationData.grade}), with hands-on experience designing and delivering production full-stack web applications and cloud services.
             </p>
             <p>
-              Currently working as an <strong className="text-indigo-600 font-semibold">AI Full Stack Developer at {profileData.company}</strong>, I combine conventional full-stack web engineering with LLM-orchestrated agent workflows, OpenAI Whisper speech processing, and automated sprint planning pipelines.
+              I recently completed a <strong className="text-indigo-600 font-semibold">Full Stack internship at Devline Solutions</strong>, where I shipped a complete e-commerce application end to end. I combine conventional full-stack web engineering with LLM-orchestrated agent workflows, OpenAI Whisper speech processing, and automated sprint planning pipelines.
             </p>
             <p>
               My flagship system, <strong className="text-slate-900 font-semibold">MindMesh</strong>, represents this architecture in action: an AI-assisted project intelligence platform integrating meeting audio transcription, multi-agent decomposition, and dual-database hybrid storage.
             </p>
             <p>
-              In parallel, I founded <strong className="text-indigo-600 font-semibold">{profileData.agency.name}</strong>, a software agency delivering end-to-end web, mobile, and cloud infrastructure through a dedicated engineering team.
+              In parallel, I founded <strong className="text-indigo-600 font-semibold">{profileData.agency.name}</strong>, a software and digital growth company that helps businesses move fully online. I lead a remote team of 4 and built our website, codtk.com, myself.
             </p>
 
             <div className="pt-4 grid grid-cols-1 sm:grid-cols-2 gap-3 border-t border-slate-200">
@@ -59,7 +59,7 @@ export default function About() {
               <div className="space-y-1">
                 <span className="text-xs font-mono font-semibold text-indigo-600 uppercase">Current Role</span>
                 <div className="text-base font-bold text-slate-900">{profileData.company}</div>
-                <p className="text-xs text-slate-500">{profileData.role}</p>
+                <p className="text-xs text-slate-500">Founder & CEO</p>
               </div>
             </SpotlightCard>
 
@@ -79,9 +79,9 @@ export default function About() {
                 <Users className="w-5 h-5" />
               </div>
               <div className="space-y-1">
-                <span className="text-xs font-mono font-semibold text-purple-600 uppercase">Agency Leadership</span>
-                <div className="text-base font-bold text-slate-900">{profileData.agency.name}</div>
-                <p className="text-xs text-slate-500">Founder & Technical Lead</p>
+                <span className="text-xs font-mono font-semibold text-purple-600 uppercase">Internship</span>
+                <div className="text-base font-bold text-slate-900">Devline Solutions</div>
+                <p className="text-xs text-slate-500">Full Stack Intern · Aug — Nov 2026</p>
               </div>
             </SpotlightCard>
           </RevealItem>

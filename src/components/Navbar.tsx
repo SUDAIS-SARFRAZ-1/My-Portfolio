@@ -13,7 +13,7 @@ const navLinks = [
   { name: "Projects", href: "#projects" },
   { name: "Skills", href: "#skills" },
   { name: "Approach", href: "#approach" },
-  { name: "AptiScript", href: "#aptiscript" },
+  { name: "CodTK", href: "#codtk" },
   { name: "Contact", href: "#contact" },
 ];
 
